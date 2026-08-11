@@ -1,0 +1,43 @@
+# One command deploy: Postgres + API + web.
+# 1) cp server/.env.example server/.env  and fill values
+# 2) set VITE_API_URL below to your public API URL
+# 3) docker compose up -d --build
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: pulead
+      POSTGRES_PASSWORD: strongpass
+      POSTGRES_DB: pulead
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  api:
+    build: ./server
+    restart: unless-stopped
+    env_file: ./server/.env
+    environment:
+      DB_CLIENT: pg
+      DATABASE_URL: postgres://pulead:strongpass@db:5432/pulead
+      PORT: "4000"
+    depends_on:
+      - db
+    ports:
+      - "4000:4000"
+
+  web:
+    build:
+      context: ./web
+      args:
+        VITE_API_URL: http://localhost:4000
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "8080:80"
+
+volumes:
+  pgdata:

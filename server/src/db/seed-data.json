@@ -1,0 +1,833 @@
+{
+  "campuses": [
+    {
+      "id": "camp_0",
+      "name": "Vadodara",
+      "sections": [
+        {
+          "id": "camp_0_s0",
+          "name": "University Office",
+          "people": [
+            {
+              "name": "Prof. (Dr.) K. N. Madhusoodanan",
+              "role": "Provost",
+              "designation": "Provost",
+              "institute": "University Office",
+              "mobile": "9349406334",
+              "email": "provost@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s0_p0"
+            },
+            {
+              "name": "Dr. Kunjal Sinha",
+              "role": "Pro VC",
+              "designation": "Pro Vice-Chancellor",
+              "institute": "University Office",
+              "mobile": "9924900225",
+              "email": "provc@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s0_p1"
+            },
+            {
+              "name": "Dr. Parul Patel",
+              "role": "Vice President",
+              "designation": "Vice President",
+              "institute": "University Office",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s0_p2"
+            },
+            {
+              "name": "Dr. Geetika Patel",
+              "role": "Vice President",
+              "designation": "Vice President",
+              "institute": "University Office",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s0_p3"
+            },
+            {
+              "name": "Dr. Komal Patel",
+              "role": "Vice President",
+              "designation": "Vice President",
+              "institute": "University Office",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s0_p4"
+            },
+            {
+              "name": "Prof. Manish Pandya",
+              "role": "Registrar",
+              "designation": "Registrar",
+              "institute": "University Office",
+              "mobile": "9879698932",
+              "email": "registrar@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s0_p5"
+            },
+            {
+              "name": "Shri Dhruvil Shah",
+              "role": "CEO",
+              "designation": "Chief Executive Officer",
+              "institute": "University Office",
+              "mobile": "9099040575",
+              "email": "ceo@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s0_p6"
+            }
+          ]
+        },
+        {
+          "id": "camp_0_s1",
+          "name": "Faculties, Deans & Principals",
+          "people": [
+            {
+              "name": "Dr. Jagdish Gohil",
+              "role": "Dean",
+              "designation": "Dean, Faculty of Medicine & Principal",
+              "institute": "Parul Institute of Medical Sciences and Research",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p0"
+            },
+            {
+              "name": "Dr. Parthasarthi Ganguly",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul Institute of Public Health",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p1"
+            },
+            {
+              "name": "Dr. Hemant Patadia",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul Institute of Allied and Healthcare Sciences",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p2"
+            },
+            {
+              "name": "Dr. Mehul Kumar Jadav",
+              "role": "Dean",
+              "designation": "Dean (Additional Charge) & Principal",
+              "institute": "Parul Institute of Physiotherapy and Research",
+              "mobile": "",
+              "email": "",
+              "status": "Additional Charge",
+              "note": "",
+              "id": "camp_0_s1_p3"
+            },
+            {
+              "name": "Dr. Chaitali Shah",
+              "role": "Principal",
+              "designation": "I/C Principal",
+              "institute": "Parul Institute of Physiotherapy",
+              "mobile": "",
+              "email": "",
+              "status": "I/C",
+              "note": "",
+              "id": "camp_0_s1_p4"
+            },
+            {
+              "name": "Dr. Adhvita Neville Deepak",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul Institute of Physiotherapy and Rehabilitation Sciences",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p5"
+            },
+            {
+              "name": "Dr. Seeta Devi",
+              "role": "Dean",
+              "designation": "Dean & Principal",
+              "institute": "Parul Institute of Nursing",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p6"
+            },
+            {
+              "name": "Dr. Devraj Chauhan",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul Institute of Nursing and Research",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p7"
+            },
+            {
+              "name": "Dr. Rajesh K. S",
+              "role": "Dean",
+              "designation": "Dean, Faculty of Pharmacy",
+              "institute": "Parul Institute of Pharmacy",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p8"
+            },
+            {
+              "name": "Dr. N. G. Raghavendra Rao",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul Institute of Pharmacy",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p9"
+            },
+            {
+              "name": "Dr. G. Chakraborthy",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul Institute of Pharmacy and Research",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p10"
+            },
+            {
+              "name": "Dr. Vivek Shrivastava",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "School of Pharmacy",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p11"
+            },
+            {
+              "name": "Dr. Dipti Patel",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Institute of Pharmaceutical Sciences",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p12"
+            },
+            {
+              "name": "Dr. Rupalben K. Jani",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul Institute of Pharmaceutical Education and Research, Vadodara",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p13"
+            },
+            {
+              "name": "Dr. Swapnil Parikh",
+              "role": "Dean",
+              "designation": "Dean & Principal",
+              "institute": "Parul Institute of Engineering and Technology",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p14"
+            },
+            {
+              "name": "Dr. Ruchi Shrivastava",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul Institute of Technology",
+              "mobile": "9909027481",
+              "email": "ruchi.shrivastava@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p15"
+            },
+            {
+              "name": "Dr. Hetal Bhaidasna",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul Institute of Engineering and Technology (Diploma Studies)",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p16"
+            },
+            {
+              "name": "Dr. Jatin S Vaidya",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul Polytechnic Institute",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p17"
+            },
+            {
+              "name": "Dr. Trilok Akhani",
+              "role": "Dean",
+              "designation": "Dean & Principal",
+              "institute": "Parul Institute of Applied Sciences",
+              "mobile": "",
+              "email": "trilokkumar.akhani@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p18"
+            },
+            {
+              "name": "Dr. Kuldeep R. Sharma",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul Institute of Applied Sciences and Research",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p19"
+            },
+            {
+              "name": "Dr. Priya Swaminarayan",
+              "role": "Director",
+              "designation": "Dean & Director",
+              "institute": "Parul Institute of Computer Application / PIET (MCA)",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p20"
+            },
+            {
+              "name": "Dr. Jitendra Sharma",
+              "role": "Director",
+              "designation": "Dean & Director",
+              "institute": "Parul Institute of Management and Research (MBA) / PIET (MBA)",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p21"
+            },
+            {
+              "name": "Dr. Amrita Singh",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul Institute of Business Administration",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p22"
+            },
+            {
+              "name": "Dr. Bhagyajit Raval",
+              "role": "Dean",
+              "designation": "Dean",
+              "institute": "Parul Institute of Architecture and Research",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p23"
+            },
+            {
+              "name": "Mr. Kandarpkumar H. Bhatt",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul Institute of Architecture and Research",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p24"
+            },
+            {
+              "name": "Dr. M N Parmar",
+              "role": "Dean",
+              "designation": "Dean & Principal",
+              "institute": "Parul Institute of Social Work",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p25"
+            },
+            {
+              "name": "Dr. Jayaram Poduval",
+              "role": "Director",
+              "designation": "Dean & Director",
+              "institute": "Parul Institute of Fine Arts",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p26"
+            },
+            {
+              "name": "Dr. Dhavalben Bhatt",
+              "role": "Dean",
+              "designation": "Dean & Chief Librarian",
+              "institute": "Parul Institute of Library and Information Science",
+              "mobile": "9825453898",
+              "email": "library@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p27"
+            },
+            {
+              "name": "Prof. Bhaskar Mitra",
+              "role": "Director",
+              "designation": "Dean & Director",
+              "institute": "Parul Institute of Design",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p28"
+            },
+            {
+              "name": "Dr. Rajendra Parikh",
+              "role": "Dean",
+              "designation": "Dean",
+              "institute": "Parul Institute of Law",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p29"
+            },
+            {
+              "name": "Dr. Ketan Desai",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul Institute of Law",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p30"
+            },
+            {
+              "name": "Dr. Kantibhai G Patel",
+              "role": "Dean",
+              "designation": "Dean & Principal",
+              "institute": "College of Agriculture",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p31"
+            },
+            {
+              "name": "Dr. Ajay Trivedi",
+              "role": "Dean",
+              "designation": "Dean & Principal",
+              "institute": "Parul Institute of Commerce",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p32"
+            },
+            {
+              "name": "Dr. Rajinder Kaur",
+              "role": "Principal",
+              "designation": "I/C Principal",
+              "institute": "Parul Institute of Liberal Arts",
+              "mobile": "",
+              "email": "",
+              "status": "I/C",
+              "note": "",
+              "id": "camp_0_s1_p33"
+            },
+            {
+              "name": "Vacant",
+              "role": "Dean",
+              "designation": "Dean (post to be appointed)",
+              "institute": "Faculty of Liberal Arts",
+              "mobile": "",
+              "email": "",
+              "status": "Vacant",
+              "note": "",
+              "id": "camp_0_s1_p34"
+            },
+            {
+              "name": "Mr. Satish Kumar Jha",
+              "role": "Dean",
+              "designation": "Dean & Principal",
+              "institute": "Parul Institute of Hotel Management & Catering Technology",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p35"
+            },
+            {
+              "name": "Dr. Manish Jangra",
+              "role": "Dean",
+              "designation": "Dean",
+              "institute": "Parul Institute of Performing Arts",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p36"
+            },
+            {
+              "name": "Dr. Hemant Toshikhane",
+              "role": "Dean",
+              "designation": "Dean & Principal",
+              "institute": "Parul Institute of Ayurved",
+              "mobile": "8469496525",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p37"
+            },
+            {
+              "name": "Dr. Hareshkumar Nandlal Soni",
+              "role": "Associate Dean",
+              "designation": "Associate Dean",
+              "institute": "Faculty of Ayurved",
+              "mobile": "7878374848",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p38"
+            },
+            {
+              "name": "Dr. Bhagwan Kulkarni",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul Institute of Ayurved and Research",
+              "mobile": "9480302935",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p39"
+            },
+            {
+              "name": "Dr. Poorav Desai",
+              "role": "Dean",
+              "designation": "Dean & Principal",
+              "institute": "Jawaharlal Nehru Homoeopathic Medical College",
+              "mobile": "9376225507",
+              "email": "poorav.desai@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p40"
+            },
+            {
+              "name": "Dr. Gaurav Vinodkumar Sharma",
+              "role": "Associate Dean",
+              "designation": "Associate Dean",
+              "institute": "Faculty of Homoeopathy",
+              "mobile": "9824372731",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p41"
+            },
+            {
+              "name": "Dr. Ankur Desai",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul Institute of Homoeopathy and Research",
+              "mobile": "9227135084",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s1_p42"
+            }
+          ]
+        },
+        {
+          "id": "camp_0_s2",
+          "name": "Cells & Committees",
+          "people": [
+            {
+              "name": "Dr. Falguni Acharya",
+              "role": "Director",
+              "designation": "Director, IQAC",
+              "institute": "Internal Quality Assurance Cell",
+              "mobile": "9825822284",
+              "email": "director.iqac@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s2_p0"
+            },
+            {
+              "name": "Dr. Babita Chaubey",
+              "role": "Director",
+              "designation": "Campus Director",
+              "institute": "Academic Monitoring Cell",
+              "mobile": "8140745181",
+              "email": "director.campus@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s2_p1"
+            },
+            {
+              "name": "Shri Jagrit Sharma",
+              "role": "Director",
+              "designation": "Director",
+              "institute": "Admission Cell",
+              "mobile": "9879105564",
+              "email": "jagrit.sharma@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s2_p2"
+            },
+            {
+              "name": "Mr. Gurcharan Singh",
+              "role": "Director",
+              "designation": "Director",
+              "institute": "Training and Placement Cell",
+              "mobile": "9839246655",
+              "email": "director.placement@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s2_p3"
+            },
+            {
+              "name": "Dr. Purvi Shah",
+              "role": "Dean",
+              "designation": "Dean",
+              "institute": "Doctoral Studies and Research",
+              "mobile": "9427637064",
+              "email": "phddean@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s2_p4"
+            },
+            {
+              "name": "Dr. Anand Joshi",
+              "role": "Director",
+              "designation": "Director (Research)",
+              "institute": "Research and Development Cell",
+              "mobile": "9879145910",
+              "email": "anand.joshi22952@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s2_p5"
+            },
+            {
+              "name": "Shri Preet Pandya",
+              "role": "Head",
+              "designation": "Head, Digital Communication and Branding",
+              "institute": "Media & Communications",
+              "mobile": "9510976491",
+              "email": "preet.pandya@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s2_p6"
+            },
+            {
+              "name": "Dr. Preeti Nair",
+              "role": "Director",
+              "designation": "Director",
+              "institute": "Centre for International Relations and Research",
+              "mobile": "9879856990",
+              "email": "preeti.nair@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s2_p7"
+            },
+            {
+              "name": "Shri Vandit Anjaria",
+              "role": "Director",
+              "designation": "Director",
+              "institute": "Office of International Affairs",
+              "mobile": "9978442919",
+              "email": "director.oia@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s2_p8"
+            },
+            {
+              "name": "Dr. Warish Patel",
+              "role": "Director",
+              "designation": "Director",
+              "institute": "Alumni Association Cell",
+              "mobile": "9898019082",
+              "email": "director.alumni@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s2_p9"
+            },
+            {
+              "name": "Captain Mahendra Pratap Singh",
+              "role": "Director",
+              "designation": "Senior Director, Campus Security & General Administration",
+              "institute": "Security",
+              "mobile": "9018041402",
+              "email": "security@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s2_p10"
+            },
+            {
+              "name": "Dr. Vaibhav Gandhi",
+              "role": "Director",
+              "designation": "Director",
+              "institute": "Faculty Development and Updation",
+              "mobile": "9825779948",
+              "email": "director.fdu@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s2_p11"
+            },
+            {
+              "name": "Dr. Saurabh Shah",
+              "role": "Director",
+              "designation": "Director",
+              "institute": "Talent and Career Development",
+              "mobile": "9426536106",
+              "email": "director.tcd@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s2_p12"
+            },
+            {
+              "name": "Dr. Rajkumari Soni",
+              "role": "Director",
+              "designation": "Director",
+              "institute": "National Education Policy Cell",
+              "mobile": "9427848468",
+              "email": "director.nep@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s2_p13"
+            },
+            {
+              "name": "Dr. Dipal Patel",
+              "role": "Director",
+              "designation": "Director",
+              "institute": "Insight Centre for Counselling and Psychological Wellness",
+              "mobile": "",
+              "email": "insights@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_0_s2_p14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "camp_1",
+      "name": "Rajkot",
+      "sections": [
+        {
+          "id": "camp_1_s0",
+          "name": "Faculties, Deans & Principals",
+          "people": [
+            {
+              "name": "Dr. Hitarth Mehta",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Rajkot Homoeopathic Medical College",
+              "mobile": "9825340073",
+              "email": "hitarth.mehtarhmc@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_1_s0_p0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "camp_2",
+      "name": "Surat",
+      "sections": [
+        {
+          "id": "camp_2_s0",
+          "name": "Faculties, Deans & Principals",
+          "people": []
+        }
+      ]
+    },
+    {
+      "id": "camp_3",
+      "name": "Ahmedabad",
+      "sections": [
+        {
+          "id": "camp_3_s0",
+          "name": "Faculties, Deans & Principals",
+          "people": [
+            {
+              "name": "Dr. Vandana B. Patel",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Parul College of Pharmacy and Research, Ahmedabad",
+              "mobile": "",
+              "email": "",
+              "status": "Active",
+              "note": "",
+              "id": "camp_3_s0_p0"
+            },
+            {
+              "name": "Dr. Gaurav Bhatt",
+              "role": "Principal",
+              "designation": "Principal",
+              "institute": "Ahmedabad Homoeopathic Medical College",
+              "mobile": "8153003828",
+              "email": "heena.rawalahmc@paruluniversity.ac.in",
+              "status": "Active",
+              "note": "",
+              "id": "camp_3_s0_p1"
+            },
+            {
+              "name": "Vacant",
+              "role": "Principal",
+              "designation": "Principal (replacement pending)",
+              "institute": "Ahmedabad Physiotherapy College",
+              "mobile": "",
+              "email": "",
+              "status": "Vacant",
+              "note": "",
+              "id": "camp_3_s0_p2"
+            },
+            {
+              "name": "Dr. Gaurav Patel",
+              "role": "Principal",
+              "designation": "Former Principal",
+              "institute": "Ahmedabad Physiotherapy College",
+              "mobile": "",
+              "email": "",
+              "status": "Left",
+              "note": "",
+              "id": "camp_3_s0_p3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
